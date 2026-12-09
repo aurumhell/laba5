@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background-color: #fff3eb;
+}
+
+header {
+    background: #ffe8df;
+    border-bottom: 1px solid #ddd;
+}
+
+header nav a {
+    color: #222;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.hero-section {
+    background: #ffdfd2;
+}
+
+.hero-section h2 {
+    margin-bottom: 15px;
+}
+
+.course-image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.review-slide {
+    display: none;
+}
+
+.review-slide.active {
+    display: block;
+}
+
+.reviews-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    background: #bd647d;
+    color: white;
+}
+
+footer a {
+    color: white;
+}
+
+.btn {
+    background-color: #d66b86;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+}
+
+.otz {
+    background-color: #ffe8df;
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Школа танцев «Ритм жизни»</title>
+</head>
+
+<body>
+  <header class="py-3">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <h1 class="h4 mb-0">
+        <a href="index.html" class="text-decoration-none text-dark">Ритм жизни</a>
+      </h1>
+      <nav class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="index.html">Главная</a>
+        <a href="cursi.html">Направления</a>
+        <a href="probnzap.html">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section py-5 text-center">
+      <div class="container">
+        <h2>Танцуй в своём ритме!</h2>
+        <p>Открой для себя движение, музыку и новые возможности.</p>
+        <a href="probnzap.html" class="btn">Записаться на пробное занятие</a>
+      </div>
+    </section>
+
+    <section class="py-5" id="advantages">
+      <div class="container">
+        <h2 class="text-center mb-4">Преимущества нашей школы</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5">Опытные педагоги</h3>
+                <p class="mb-0">В нашей школе преподают опытные инструкторы, мастера своего дела, которые помогут освоить любые танцевальные стили. Педагоги постоянно повышают квалификацию на мастер-классах и конкурсах.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5">Удобный график</h3>
+                <p class="mb-0">Мы предлагаем гибкий график занятий, чтобы можно было совмещать танцы с работой и учёбой. Также доступна онлайн-платформа с видеоуроками.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h3 class="h5">Дружная атмосфера</h3>
+                <p class="mb-0">В нашей школе вы найдёте единомышленников, с которыми сможете делиться своими успехами и радостью от танца.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 otz">
+      <div class="container">
+        <h2 class="text-center mb-4">Отзывы учеников</h2>
+
+        <div class="review-slide active">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Анна</h3>
+                <p class="mb-0">Очень нравится атмосфера в школе. На занятиях всегда интересно и комфортно.</p>
+              </div></div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Иван</h3>
+                <p class="mb-0">Педагог понятно объясняет движения, а результат заметен уже после первых занятий.</p>
+              </div></div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Елена</h3>
+                <p class="mb-0">Удобное расписание и хорошие преподаватели. С удовольствием прихожу на тренировки.</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-slide">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Дмитрий</h3>
+                <p class="mb-0">Занятия проходят в дружной атмосфере. Рад, что решил попробовать танцы.</p>
+              </div></div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Ольга</h3>
+                <p class="mb-0">Можно выбрать подходящий уровень и заниматься в удобное время.</p>
+              </div></div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100"><div class="card-body">
+                <h3 class="h5">Мария</h3>
+                <p class="mb-0">Мне нравится латина, занятия заряжают энергией на всю неделю!</p>
+              </div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-controls">
+          <button type="button" class="btn btn-primary" id="prevReview">Назад</button>
+          <button type="button" class="btn btn-primary" id="nextReview">Вперёд</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4 text-center">
+      <div class="container">
+        <h2>Выбери своё направление</h2>
+        <p>Посмотри направления и рассчитай стоимость абонемента.</p>
+        <a href="cursi.html" class="btn btn-primary">Перейти к направлениям</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4" id="contacts">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <h2 class="h5">Ритм жизни</h2>
+          <a href="cursi.html">Наши направления</a>
+        </div>
+        <div class="col-md-4">
+          <h2 class="h5">Контакты</h2>
+          <p class="mb-1">Адрес: г. Москва, ул. Танцевальная, 10</p>
+          <p class="mb-1">Телефон: +7 (900) 123-45-67</p>
+          <a href="mailto:info@ritm-life.ru">info@ritm-life.ru</a>
+        </div>
+        <div class="col-md-4">
+          <h2 class="h5">Запись</h2>
+          <a href="probnzap.html">Записаться на пробное занятие</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animation.js" defer></script>
+</body>
+</html>
